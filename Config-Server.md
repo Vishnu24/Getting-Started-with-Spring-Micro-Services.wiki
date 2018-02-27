@@ -1,7 +1,11 @@
 Here We are explaining How Config Server works
 Here is the link below that describe all the usage of config server
 
-https://dzone.com/articles/microservices-and-spring-cloud-config-server
+https://dzone.com/articles/microservices-and-spring-cloud-config-server.
+
+Whenever you are creating your config server you need to add following dependencies
+1. * spring-cloud-config-server
+
 
 The config server stores all microservices property files in a version control system so they can be... version controlled. And this version control system can be Git, the most popular, or SVN. Also, you can store it in a filesystem — then your profile should be native.
 
