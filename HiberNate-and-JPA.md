@@ -1,0 +1,1 @@
+https://dzone.com/articles/spring-boot-hibernate-multitenancy-implementation
